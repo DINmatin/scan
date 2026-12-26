@@ -20,6 +20,8 @@ Publisher: Martin Höglund. Contact: martin_hg@outlook.com.
 
 Read the English and German policy and confirm that the technical description and your support-data handling are accurate. This is a technical privacy draft, not a guarantee of legal or Meta review approval. No country, address, fixed email-retention period or regulator jurisdiction has been invented. The legitimate-interest wording and any additional obligations for your actual jurisdiction should be confirmed before treating this as a final legal policy.
 
+The policy explicitly discloses USER_ID and USER_AGE collection/processing, source, purpose, recipients, transient in-app retention, and a free worldwide deletion-request process covering these data. It distinguishes publisher-held records from Meta-controlled records.
+
 The app's current version processes camera frames and QR text locally; forwarding a link after Open, email support and website hosting are separate disclosures. GitHub Pages logs visitor IP addresses for security. The site has no tracking scripts, external fonts or forms. Only these public information files belong here: do not upload Android signing keys, APK backups, Unity's whole project, private camera images or account credentials.
 
 No website was published by the preparation script. No production key or APK was changed.
